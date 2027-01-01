@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14322a">
+<title>Mexican Train</title>
+<link rel="icon" type="image/svg+xml" href="exergy-logo.svg">
+<style>:root{--felt: #14322a;--felt2: #1c4438;--ink: #f4efe2;--muted: #b9c8bd;--brass: #e6b450;--ivory: #fbf6e8;--edge: #d9cfb4;--red: #d8473d;--open: #f08a24;--wait: #5aa9e6}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;background:var(--felt);color:var(--ink);font:16px/1.35 -apple-system,system-ui,Segoe UI,Roboto,sans-serif}body{padding:env(safe-area-inset-top) 12px calc(env(safe-area-inset-bottom) + 16px);min-height:100vh;max-width:640px;margin:0 auto}header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:12px 2px 6px}h1{margin:0;font-size:22px;letter-spacing:.5px;color:var(--brass)}h1 small{color:var(--muted);font-size:13px;font-weight:400;margin-left:6px}#you:not(:empty):before{content:"\b7  "}#round{color:var(--muted);font-size:13px;text-align:right}.card{background:var(--felt2);border-radius:14px;padding:14px;margin:10px 0}.hero{display:block;width:calc(100% + 28px);aspect-ratio:2.2;object-fit:cover;object-position:center;margin:-14px -14px 12px;border-radius:14px 14px 0 0}.hidden{display:none!important}input{width:100%;font-size:18px;padding:12px;border-radius:10px;border:1px solid #3b6657;background:#0f2620;color:var(--ink)}select{width:100%;font:inherit;padding:11px;margin-top:4px;border-radius:10px;border:1px solid #3b6657;background:#0f2620;color:var(--ink)}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:45vh;overflow:auto;font:12px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace}input[type=range]{padding:0;accent-color:var(--brass)}button{-webkit-appearance:none;appearance:none;touch-action:manipulation;font:inherit;font-weight:600;border:0;border-radius:12px;padding:13px 16px;color:#1b1b1b;background:var(--brass);cursor:pointer}button:disabled{opacity:.35}button.ghost{background:#2c5a4b;color:var(--ink)}button.big{width:100%;font-size:19px;padding:16px;margin-top:10px}#status{font-size:18px;font-weight:600}#status.mine{color:var(--brass)}#note{color:var(--muted);font-size:14px;margin-top:4px;min-height:1em}ul.players{list-style:none;padding:0;margin:8px 0 0}ul.players li{display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid #2c5a4b}ul.players li.you{color:var(--brass)}.trains{display:flex;flex-direction:column;gap:6px}#phonehub{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--brass);font-size:12px;font-weight:600;margin-bottom:3px}#phonehub svg{width:54px;height:auto}.train{display:flex;align-items:center;gap:8px;padding:8px;border-radius:10px;background:#12302a;border:2px solid transparent}.train.turn{border-color:#3b6657}.train.can{border-color:var(--brass);background:#2b4a2f;cursor:pointer}.train .who{flex:0 0 34%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}.train .who b{display:block;font-size:15px}.train .line{flex:1;display:flex;gap:3px;overflow:hidden;justify-content:flex-end;align-items:center}.badge{font-size:11px;font-weight:700;border-radius:6px;padding:1px 5px;margin-left:2px;color:#1b1b1b}.badge.open{background:var(--open)}.badge.wait{background:var(--wait)}.end{font-weight:700;color:var(--brass);font-size:15px;min-width:22px;text-align:right}#hand{display:flex;flex-wrap:wrap;gap:9px;padding:6px 0 2px;min-height:70px;touch-action:pan-y}#hand svg{width:clamp(58px,19vw,76px);height:auto}.tile.flipped svg{transform:rotate(180deg)}.tile{touch-action:none;user-select:none;-webkit-user-select:none;border-radius:9px;transition:transform .12s;position:relative}.tile.sel{transform:translateY(-8px);filter:drop-shadow(0 0 6px var(--brass))}.tile.dead svg{opacity:.55}.tile.live:after{content:"";position:absolute;left:40%;right:40%;bottom:-6px;height:3px;border-radius:2px;background:var(--brass)}.tile.drag{z-index:5;transition:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}.tile.gap{outline:2px dashed var(--brass);outline-offset:2px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}#uno{grid-column:span 2;font-size:24px;letter-spacing:3px;background:var(--red);color:#fff;padding:16px}#uno.said{background:#6c2d29}#rotate{padding:5px 9px;font-size:13px}.hint{color:var(--muted);font-size:13px;margin:4px 0 0}table.scores{width:100%;border-collapse:collapse;margin-top:6px}table.scores td,table.scores th{padding:7px 4px;text-align:right;border-bottom:1px solid #2c5a4b}table.scores td:first-child,table.scores th:first-child{text-align:left}#lines{color:var(--muted);font-size:13px;margin:0;padding-left:18px}#toast{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 14px);background:#f4efe2;color:#222;padding:12px 14px;border-radius:12px;font-weight:600;box-shadow:0 8px 20px #0006;z-index:9}#qr{background:#fff;border-radius:12px;padding:8px;display:flex;justify-content:center;margin:10px auto 4px;max-width:320px}#qr svg{width:100%;height:auto;display:block}#link{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px;padding:4px 2px}#meter{flex:0 0 60px;height:6px;border-radius:3px;background:#0f2620;overflow:hidden}#meter i{display:block;height:100%;width:0;background:var(--brass);transition:width .1s}#link b{color:var(--ink);font-weight:600}#banner{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:900;color:#fff;background:#d8473de0;letter-spacing:8px;z-index:10;pointer-events:none}details summary{cursor:pointer;color:var(--muted);font-size:14px}.found{display:flex;flex-wrap:wrap;gap:7px}.found .tile svg{width:clamp(54px,17vw,70px);height:auto}.found .tile.unsure{outline:2px solid var(--open);outline-offset:1px}.found .tile.sel{outline:3px solid var(--brass);outline-offset:1px;transform:none;filter:none}.step{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}.step b{font-size:22px;min-width:34px;text-align:center}.step button{padding:8px 16px;font-size:20px}#photo{width:100%;height:auto;border-radius:10px;margin-top:8px;display:block}.row{display:flex;gap:8px}.row>*{flex:1}@media(max-width:600px){header{padding:5px 2px 2px}h1{font-size:19px}#round{font-size:11px}.card{padding:8px;margin:5px 0;border-radius:10px}.hero{width:calc(100% + 16px);margin:-8px -8px 8px;border-radius:10px 10px 0 0}.trains{gap:3px}.train{gap:5px;padding:4px 6px}.train .who{font-size:11px}.train .who b{font-size:12px}.train .line svg{width:34px;height:auto}.end{font-size:13px}#play .card:last-child>p.hint{display:none}body.playing #log,body.playing #version,body.playing #bandwidthpanel,#trainhint.idle{display:none}body.playing{display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:0;overflow:hidden;padding:env(safe-area-inset-top) 6px max(4px,env(safe-area-inset-bottom))}body.playing header{align-items:center}body.playing h1{font-size:0;min-width:0}body.playing h1 small{font-size:13px;margin:0;color:var(--brass)}body.playing #you:before{content:none}body.playing #link{padding:1px 2px}#play{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}#play .card{flex:none;margin:4px 0 0}#play .card:nth-child(2){flex:0 1 auto;min-height:96px;overflow-y:auto}#play .card:last-child{flex:1 0 54%;display:flex;flex-direction:column}#phonehub svg{width:42px}#hand{flex:1 1 0;min-height:0;display:grid;grid-template-columns:repeat(var(--across, 4),max-content);padding:10px 2px 8px;gap:12px;align-content:space-evenly;justify-content:space-evenly}#hand.full{gap:8px;overflow-y:auto;align-content:flex-start}#hand.full .tile{touch-action:pan-y}#hand svg{width:var(--tile, 72px);display:block}.actions{gap:6px;margin-top:5px;grid-template-columns:1fr 1fr 1fr}#undo{grid-column:span 3!important;order:-1}#play .actions button{padding:11px 6px}#uno{grid-column:auto;font-size:18px}#status{font-size:16px}#note,.hint{font-size:11px}}</style>
+</head>
+<body>
+<header><h1>Mexican Train<small id="you"></small></h1><div id="round"></div></header>
+<div id="link" class="hidden"><span id="meter"><i></i></span><span id="linktext"></span></div>
+<details id="bandwidthpanel" class="card hidden">
+  <summary>Acoustic bandwidth debug</summary>
+  <p class="hint">Coordinate a two-way check with the first connected client. The test exercises every waveform, records decoded probes, estimates payload rate, and measures microphone energy.</p>
+  <button id="bandwidthcheck" class="ghost">Run bandwidth check</button>
+  <pre id="bandwidthdebug" aria-live="polite">Not run yet.</pre>
+</details>
+
+<section id="home" class="card hidden">
+  <img class="hero" src="game-table.svg" alt="Illustrated Mexican Train dominoes with matching pips branching from a central double">
+  <p style="margin-top:0">Your name at the table</p>
+  <input id="name" maxlength="24" autocomplete="nickname" placeholder="Your name">
+  <label class="hint" for="waveform">Sound strategy</label>
+  <select id="waveform"></select>
+  <label class="hint" for="power">Transmit power · <span id="powertext">100%</span></label>
+  <input id="power" type="range" min="20" max="120" step="5" value="100">
+  <p class="hint">The invitation carries this choice so joining phones match it.</p>
+  <button id="host" class="big">Host a game on this device</button>
+  <button id="resume" class="big ghost hidden">Go on with the last game</button>
+  <button id="countalone" class="big ghost">Count real dominoes</button>
+  <p class="hint">The host's phone deals and keeps the game. The others join by scanning the code it shows, and the phones talk by short chirps: keep them on the table, with the sound up, a few feet apart at most.</p>
+  <details><summary>Acoustic listening check</summary>
+    <p class="hint">Plays one test frame through this phone's speaker and records it through its microphone. The readout measures the captured signal, including energy below 20 kHz.</p>
+    <button id="check" class="ghost">Play and measure</button> <span id="checked" class="hint"></span>
+  </details>
+</section>
+
+<section id="join" class="card hidden">
+  <p style="margin-top:0">Your name at the table</p>
+  <input id="jname" maxlength="24" autocomplete="nickname" placeholder="Your name">
+  <button id="sit" class="big">Join the game</button>
+  <p class="hint">This phone asks to use the microphone: the game is played by sound. Your dominoes show on this phone only, and only this phone can read them.</p>
+  <p class="hint" id="joinwave"></p>
+  <p class="hint" id="joinnote"></p>
+</section>
+
+<section id="lobby" class="card hidden">
+  <div id="lobbywho" style="font-weight:600">At the table</div>
+  <div id="qrbox" class="hidden">
+    <div id="qr"></div>
+    <p class="hint" style="text-align:center">Scan with each phone that plays. Then keep this phone near them.</p>
+    <div class="row"><button id="copy" class="ghost">Copy the link</button></div>
+  </div>
+  <ul class="players" id="lobbyplayers"></ul>
+  <div id="joinactions" class="actions hidden"><button id="canceljoin" type="button" class="ghost">Cancel</button><button id="retryjoin" type="button">Retry</button></div>
+  <button id="start" class="big hidden">Start game</button>
+  <button id="tablestart" class="big ghost hidden">Start with real dominoes</button>
+  <button id="solo" class="big ghost hidden">Test alone</button>
+  <p class="hint" id="lobbyhint"></p>
+</section>
+
+<section id="play" class="hidden">
+  <div class="card">
+    <div id="status"></div>
+    <div id="note"></div>
+  </div>
+  <div class="card">
+    <div id="phonehub"></div>
+    <div class="trains" id="trains"></div>
+    <p class="hint" id="trainhint"></p>
+  </div>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center"><b>Your dominoes</b><span><span class="hint" id="handcount"></span> <button id="rotate" class="ghost" disabled>Rotate 180°</button></span></div>
+    <div id="hand"></div>
+    <p class="hint">Tap a domino to choose it, then tap a lit train. Drag a domino to put your hand in order.</p>
+    <div class="actions">
+      <button id="draw" class="ghost">Draw</button>
+      <button id="pass" class="ghost">Pass</button>
+      <button id="undo" class="ghost hidden" style="grid-column: span 2">Take back the string</button>
+      <button id="uno">UNO</button>
+    </div>
+  </div>
+</section>
+
+<section id="count" class="card hidden">
+  <div style="font-weight:700;font-size:18px">Dominoes on the table</div>
+  <p class="hint" id="counthint"></p>
+  <button id="snap" class="big">Photo of my dominoes</button>
+  <div class="actions"><button id="pick" class="ghost">Choose a photo</button><button id="out" class="ghost">I went out: 0</button></div>
+  <div style="display:flex;gap:8px;margin-top:10px"><input id="typed" type="number" inputmode="numeric" min="0" max="1092" placeholder="Or type your points"><button id="sendtyped">Send</button></div>
+  <ul class="players" id="countplayers"></ul>
+</section>
+
+<section id="reader" class="hidden">
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b id="total" style="font-size:19px"></b><button id="shut" class="ghost">Close</button></div>
+    <canvas id="photo" width="1" height="1" class="hidden"></canvas>
+    <p class="hint" id="readhint"></p>
+  </div>
+  <div class="card">
+    <div id="found" class="found"></div>
+    <div id="edit" class="hidden">
+      <div class="step"><span>One half</span><button data-k="0" data-d="-1" class="ghost">−</button><b id="half0"></b><button data-k="0" data-d="1" class="ghost">+</button></div>
+      <div class="step"><span>Other half</span><button data-k="1" data-d="-1" class="ghost">−</button><b id="half1"></b><button data-k="1" data-d="1" class="ghost">+</button></div>
+      <div class="actions"><button id="drop" class="ghost">Not a domino</button><button id="okay" class="ghost">Done</button></div>
+    </div>
+    <div class="actions"><button id="add" class="ghost">Add a domino</button><button id="retake" class="ghost">New photo</button></div>
+    <button id="use" class="big">Send</button>
+    <p class="hint">The photo stays on this phone: it is read here, and only the points go to the other phones.</p>
+  </div>
+</section>
+<input type="file" id="cam" accept="image/*" capture="environment" hidden>
+<input type="file" id="lib" accept="image/*" hidden>
+
+<section id="scored" class="card hidden">
+  <div id="scoredtitle" style="font-weight:700;font-size:18px"></div>
+  <table class="scores"><thead><tr><th>Player</th><th>Round</th><th>Total</th></tr></thead><tbody id="scorerows"></tbody></table>
+  <button id="again" class="big">Next round</button>
+</section>
+
+<section id="log" class="card hidden"><ol id="lines"></ol></section>
+<div id="toast" class="hidden"></div>
+<div id="banner" class="hidden">UNO!</div>
+<p id="version" class="hint" style="text-align:center">Version d743761ac4</p>
+<script type="module" src="app.js?v=d743761ac4"></script>
+</body>
+</html>
